@@ -12,7 +12,7 @@ import { getTranslations } from "next-intl/server";
 import { IconArrowRight, IconBank, IconCheck, IconMap, IconNetwork, IconShield } from "@/components/icons";
 
 const REGISTER_URL = "https://admin.geoatm.app/apply";
-const SIGN_IN_URL = "https://admin.geoatm.app/operators";
+const SIGN_IN_URL = "https://admin.geoatm.app/signin";
 const CONTACT_EMAIL = "info@geoatm.app";
 
 export const metadata: Metadata = {

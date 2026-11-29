@@ -260,7 +260,7 @@ export default async function HomePage() {
             <p className="inst-alt">
               {t.rich("inst.alt", {
                 email: CONTACT_EMAIL,
-                signin: (c) => <a href="https://admin.geoatm.app/">{c}</a>,
+                signin: (c) => <a href="https://admin.geoatm.app/signin">{c}</a>,
                 mail: (c) => <a href={PARTICIPATE_MAILTO}>{c}</a>,
               })}
             </p>
