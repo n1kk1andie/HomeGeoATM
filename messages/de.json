@@ -178,7 +178,7 @@
     "sub": "Sehen Sie, wie Ihr Netzwerk abgedeckt ist, wie Sie im Vergleich zu anderen Instituten dastehen und wo Ihr nächster Geldautomat den größten Unterschied machen könnte. Die Daten basieren auf Ihrem eigenen Bestand und Ihren Berichten sowie den öffentlichen Geldautomaten-Datenbanken und Suchanfragen der GeoATM App.",
     "register": "Registrieren",
     "signIn": "anmelden",
-    "small": "Der Eintrag ist kostenlos. Monitor bietet eine 30-tägige kostenlose Testphase. Enterprise beinhaltet zusätzlich die <a>einwilligungsbasierte Weitergabe an Verbände und Aufsichtsbehörden</a>.",
+    "small": "Der Eintrag ist kostenlos. Monitor beginnt mit einer 14-tägigen kostenlosen Testphase, sobald Ihre Organisation verifiziert ist. Enterprise beinhaltet zusätzlich die <a>einwilligungsbasierte Weitergabe an Verbände und Aufsichtsbehörden</a>.",
     "devicesAlt": "Das GeoATM -Betreiberportal auf einem Tablet zeigt das Geldautomatennetz einer Bank in ganz London zusammen mit anderen Instituten, Netzwerklücken und Abdeckungslücken an, und auf einem Smartphone zeigt es die Verfügbarkeit mit Ausnahmen, Standorte von Wettbewerbern und Kundenprobleme an.",
     "devicesCaption": "Das Betreiberportal. Beispieldaten.",
     "decisionsTitle": "Drei Entscheidungen, ein Netzwerk",
@@ -296,9 +296,11 @@
           "3": "Geldautomaten anderer Institute in Ihrer Nähe",
           "4": "Was Kunden an Ihren Geldautomaten melden",
           "5": "Vergleichen Sie zwei Netzwerke oder zwei Standorte in Ihrem Land",
-          "6": "Senden Sie Korrekturen an OpenStreetMap"
+          "6": "Senden Sie Korrekturen an OpenStreetMap",
+          "7": "E-Mail-Eingang: Ihr Überwachungssystem sendet den Tagesbericht direkt per E-Mail",
+          "8": "Benachrichtigungen an Microsoft Teams, Slack oder Ihre eigenen Systeme"
         },
-        "note": "30 Tage kostenlos testen, ab dem Tag der Registrierung",
+        "note": "14 Tage kostenlos testen, ab dem Tag der Verifizierung Ihrer Organisation",
         "cta": "Kostenlos testen"
       },
       "intelligence": {
@@ -332,16 +334,16 @@
         "body": "Sagen Sie uns, wer Sie sind, und wählen Sie einen Tarif. Ihr Konto ist sofort eröffnet."
       },
       "verification": {
-        "title": "Offizielles Profil (optional)",
-        "body": "Um Ihre Geldautomaten und ihren Live-Status auf der öffentlichen Karte als Betreiber zu zeigen oder Daten mit Aufsichtsbehörden zu teilen, lassen Sie sich über <gv></gv> verifizieren: Sie weisen Ihre E-Mail-Domain nach, und eine unabhängig ermittelte Person in Ihrer Organisation bestätigt Sie."
+        "title": "Organisation verifizieren",
+        "body": "Weisen Sie Ihre E-Mail-Domain über <gv></gv> mit einem einzigen DNS-Eintrag nach. Passt sie zu Ihrem Institut, sind Sie automatisch verifiziert: Ihre Geldautomaten können als Betreiber auf der öffentlichen Karte erscheinen, und Sie können Daten mit Aufsichtsbehörden teilen."
       },
       "portal": {
         "title": "Betreiberportal",
         "body": "Fügen Sie Ihre Geldautomaten hinzu; sie bleiben in Ihrem Konto privat. Jeder wird mit dem öffentlichen Register und den Einträgen anderer Institute abgeglichen."
       },
       "trial": {
-        "title": "30 Tage kostenlos testen",
-        "body": "Monitor, ab dem Tag der Registrierung. Das Portal führt Buch darüber, was es gefunden und was Sie behoben haben."
+        "title": "14 Tage kostenlos testen",
+        "body": "Monitor, ab dem Tag der Verifizierung Ihrer Organisation. Das Portal führt Buch darüber, was es gefunden und was Sie behoben haben."
       },
       "subscription": {
         "title": "Abonnement",
@@ -351,7 +353,7 @@
     "trust": {
       "badge": "Verifiziert von <gv></gv>",
       "title": "Verifizierte Institutionen, geprüfte Angaben",
-      "body": "Bevor eine Bank ihre Daten veröffentlichen kann, weist sie die Kontrolle über ihre E-Mail-Domain nach. Ein unabhängiger Mitarbeiter der Bank bestätigt diese Angaben. Jeder hinzugefügte Geldautomat wird mit der öffentlichen Karte und den Einträgen anderer Institute abgeglichen. Ein strittiger Geldautomat bleibt bis zur Klärung des Sachverhalts von der Karte entfernt. Jede Entscheidung wird im Verifizierungsdienst des GEO-Netzwerks (<b><gv></gv></b>) protokolliert. Es handelt sich dabei nicht um eine Banklizenz. Nach einmaliger Verifizierung wird ein Institut in allen GEO-Produkten anerkannt.",
+      "body": "Bevor eine Bank ihre Daten veröffentlichen kann, weist sie die Kontrolle über ihre E-Mail-Domain nach, und diese Domain muss zum eingetragenen Institut passen; andernfalls prüft GeoATM sie, bevor etwas veröffentlicht wird. Jeder hinzugefügte Geldautomat wird mit der öffentlichen Karte und den Einträgen anderer Institute abgeglichen. Ein strittiger Geldautomat bleibt bis zur Klärung des Sachverhalts von der Karte entfernt. Jede Entscheidung wird im Verifizierungsdienst des GEO-Netzwerks (<b><gv></gv></b>) protokolliert. Es handelt sich dabei nicht um eine Banklizenz. Nach einmaliger Verifizierung wird ein Institut in allen GEO-Produkten anerkannt.",
       "dataTitle": "Ihre Daten bleiben Ihre.",
       "dataBody": "Statusberichte, Uploads und Ergebnisse sind nur für Ihre Organisation und das GeoATM Team einsehbar. Andere Institutionen sehen Ihre Geldautomaten lediglich als Standorte auf der öffentlichen Karte, es sei denn, Sie entscheiden sich mit Ihrer Zustimmung, weitere Informationen über Enterprise freizugeben. Ihre Verfügbarkeits-, Historien- und Aufsichtsberichte sind in jedem Tarif enthalten."
     },
@@ -360,7 +362,7 @@
       "q1": "Müssen wir GeoATM mit unseren Geldautomaten verbinden?",
       "a1": "Nein. Die Überwachung greift auf Ihre Geldautomatenbestände und den von Ihnen bereits erstellten täglichen Statusbericht zurück, der mit den öffentlichen Geldautomatendaten abgeglichen wird. Die direkte Anbindung Ihres eigenen Überwachungssystems besprechen wir mit Ihnen im Rahmen der Enterprise-Version.",
       "q2": "Was wird durch Verifizierung festgestellt?",
-      "a2": "Dass Ihre Organisation die Kontrolle über ihre E-Mail-Domain hat und dass eine dort ansässige Person, die wir unabhängig gefunden haben, bestätigt hat, dass Sie in ihrem Namen handeln dürfen. Es handelt sich nicht um eine Banklizenz; sofern eine Aufsichtsbehörde eine Liste veröffentlicht, wird diese im Register separat ausgewiesen.",
+      "a2": "Dass Ihre Organisation die Kontrolle über ihre E-Mail-Domain hat und dass diese Domain zum eingetragenen Institut passt (oder, falls nicht, dass GeoATM sie geprüft hat). Es handelt sich nicht um eine Banklizenz; sofern eine Aufsichtsbehörde eine Liste veröffentlicht, wird diese im Register separat ausgewiesen.",
       "q3": "Können andere Banken unsere Daten einsehen?",
       "a3": "Nur wenn Sie die Daten freigeben. Ihre Statusberichte, Uploads und Ergebnisse gehören Ihnen. Andere Institutionen sehen Ihre Geldautomaten lediglich als Standorte auf der öffentlichen Karte, genau wie Sie deren Standorte sehen. Und genau diese Daten werden für einen Netzwerkvergleich verwendet. In der Enterprise-Version können Sie ausgewählte Datensätze mit einer bestimmten Organisation teilen – zu Bedingungen, die Sie festlegen und jederzeit widerrufen können.",
       "q4": "Zahlt ein Verband oder eine Aufsichtsbehörde für den Erhalt der von uns geteilten Daten?",

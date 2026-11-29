@@ -6,7 +6,7 @@ import LanguagePicker from "@/components/LanguagePicker";
 // finder for everyone, and the operator portal's sign-in for institutions.
 // All stay visible on phones.
 export const APP_URL = "https://geoatm.app";
-export const SIGN_IN_URL = "https://admin.geoatm.app/operators";
+export const SIGN_IN_URL = "https://admin.geoatm.app/signin";
 
 export default async function NavActions() {
   const t = await getTranslations("nav");

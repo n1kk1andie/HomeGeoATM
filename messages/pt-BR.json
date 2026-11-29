@@ -178,7 +178,7 @@
     "sub": "Veja como sua rede está coberta, sua posição em relação a outras instituições e onde seu próximo caixa eletrônico poderia fazer a maior diferença. A partir do seu próprio inventário e relatórios, e do registro público de caixas eletrônicos e buscas no aplicativo GeoATM.",
     "register": "Cadastrar-se",
     "signIn": "Entrar",
-    "small": "O cadastro é gratuito. O Monitor oferece um período de teste gratuito de 30 dias. A versão Enterprise inclui o compartilhamento com base <a>consentimento com associações e órgãos reguladores</a>",
+    "small": "O cadastro é gratuito. O Monitor começa com um teste gratuito de 14 dias quando sua organização é verificada. A versão Enterprise inclui o <a>compartilhamento com base em consentimento com associações e órgãos reguladores</a>.",
     "devicesAlt": "O portal do operador GeoATM em um tablet mostra a rede de caixas eletrônicos de um banco em Londres, juntamente com outras instituições, lacunas na rede e áreas sem cobertura. Em um celular, o portal exibe a disponibilidade com exceções, a localização de concorrentes e problemas relatados pelos clientes.",
     "devicesCaption": "Portal do operador. Dados ilustrativos.",
     "decisionsTitle": "Três decisões, uma rede",
@@ -296,9 +296,11 @@
           "3": "Caixas eletrônicos de outras instituições perto de você",
           "4": "O que os clientes relatam em seus caixas eletrônicos",
           "5": "Compare duas redes, ou dois sites, em seu país.",
-          "6": "Enviar correções para OpenStreetMap"
+          "6": "Enviar correções para OpenStreetMap",
+          "7": "Envio por e-mail: seu sistema de monitoramento envia o relatório diário diretamente",
+          "8": "Alertas no Microsoft Teams, Slack ou nos seus próprios sistemas"
         },
-        "note": "Teste grátis de 30 dias, a partir do dia do cadastro",
+        "note": "Teste grátis de 14 dias, a partir do dia em que sua organização é verificada",
         "cta": "Começar o teste grátis"
       },
       "intelligence": {
@@ -332,16 +334,16 @@
         "body": "Diga quem você é e escolha um plano. Sua conta é aberta na hora."
       },
       "verification": {
-        "title": "Perfil oficial (opcional)",
-        "body": "Para mostrar seus caixas e o status ao vivo no mapa público como operador, ou para compartilhar com reguladores, verifique-se pelo <gv></gv>: comprove seu domínio de e-mail, e alguém da sua organização, encontrado de forma independente, confirma você."
+        "title": "Verifique sua organização",
+        "body": "Comprove seu domínio de e-mail pelo <gv></gv> com um único registro DNS. Se ele corresponder à sua instituição, você é verificado automaticamente: seus caixas podem aparecer no mapa público como operador e você pode compartilhar com reguladores."
       },
       "portal": {
         "title": "Portal do operador",
         "body": "Adicione seus caixas; eles ficam privados na sua conta. Cada um é conferido com o registro público e com os cadastros de outras instituições."
       },
       "trial": {
-        "title": "Teste grátis por 30 dias",
-        "body": "Monitor, a partir do dia do cadastro. O portal acompanha o que encontrou e o que você corrigiu."
+        "title": "Teste grátis por 14 dias",
+        "body": "Monitor, a partir do dia em que sua organização é verificada. O portal acompanha o que encontrou e o que você corrigiu."
       },
       "subscription": {
         "title": "Subscrição",
@@ -351,7 +353,7 @@
     "trust": {
       "badge": "Verificado por <gv></gv>",
       "title": "Instituições verificadas, alegações checadas",
-      "body": "Antes de um banco poder publicar, ele comprova o controle de seu domínio de e-mail e alguém do banco, identificado independentemente do solicitante, confirma essa informação. Cada caixa eletrônico adicionado é verificado no mapa público e nas listas de outras instituições; um caixa eletrônico contestado permanece fora do mapa até que a situação seja resolvida. Cada decisão é registrada no <b><gv></gv></b>, o serviço de verificação da rede GEO. Não se trata de uma licença bancária. Verificada uma vez, a instituição passa a ser reconhecida em todos os produtos GEO.",
+      "body": "Antes de um banco poder publicar, ele comprova o controle de seu domínio de e-mail, e esse domínio deve corresponder à instituição registrada; quando não corresponde, a GeoATM o verifica antes de qualquer publicação. Cada caixa eletrônico adicionado é verificado no mapa público e nas listas de outras instituições; um caixa eletrônico contestado permanece fora do mapa até que a situação seja resolvida. Cada decisão é registrada no <b><gv></gv></b>, o serviço de verificação da rede GEO. Não se trata de uma licença bancária. Verificada uma vez, a instituição passa a ser reconhecida em todos os produtos GEO.",
       "dataTitle": "Seus dados continuam sendo seus.",
       "dataBody": "Os relatórios de status, os uploads e as descobertas são visíveis apenas para sua organização e para a equipe GeoATM. Outras instituições visualizam seus caixas eletrônicos apenas como localizações no mapa público, a menos que você opte por compartilhar mais informações no plano Enterprise, mediante sua autorização. Seus próprios relatórios de tempo de atividade, histórico e para órgãos reguladores estão incluídos em todos os planos."
     },
@@ -360,7 +362,7 @@
       "q1": "Precisamos conectar GeoATM aos nossos caixas eletrônicos?",
       "a1": "Não. O Monitor funciona com base no seu inventário de caixas eletrônicos e no relatório de status diário que você já gera, comparando-os com o registro público de caixas eletrônicos. A conexão direta do seu próprio sistema de monitoramento é algo que discutimos com você no plano Enterprise.",
       "q2": "O que a verificação estabelece?",
-      "a2": "Que sua organização controla seu domínio de e-mail e que alguém lá, que encontramos de forma independente, confirmou que você pode agir em nome dela. Não se trata de uma licença bancária; quando um órgão regulador publica uma lista, o registro mostra isso separadamente.",
+      "a2": "Que sua organização controla seu domínio de e-mail e que esse domínio corresponde à instituição registrada (ou, quando não corresponde, que a GeoATM o verificou). Não se trata de uma licença bancária; quando um órgão regulador publica uma lista, o registro mostra isso separadamente.",
       "q3": "Outros bancos podem ver nossos dados?",
       "a3": "A menos que você compartilhe. Seus relatórios de status, uploads e descobertas são seus. Outras instituições veem seus caixas eletrônicos apenas como localizações no mapa público, assim como você vê os delas, e isso é tudo o que uma comparação de rede utiliza. No plano Enterprise, você pode optar por compartilhar conjuntos de dados selecionados com uma organização específica, nos termos que você define e pode revogar.",
       "q4": "Alguma associação ou órgão regulador paga para receber os dados que compartilhamos?",

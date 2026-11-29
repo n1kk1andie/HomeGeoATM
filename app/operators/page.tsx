@@ -12,13 +12,13 @@ import { getTranslations } from "next-intl/server";
 import { IconArrowRight, IconBank, IconCheck, IconMap, IconNetwork, IconShield } from "@/components/icons";
 
 const REGISTER_URL = "https://admin.geoatm.app/apply";
-const SIGN_IN_URL = "https://admin.geoatm.app/operators";
+const SIGN_IN_URL = "https://admin.geoatm.app/signin";
 const CONTACT_EMAIL = "info@geoatm.app";
 
 export const metadata: Metadata = {
   title: "For banks and ATM operators",
   description:
-    "Decisions about your ATM network, not just a map: how your network is covered, where you stand against other institutions, and how candidate sites compare. Free listing; Monitor with a 30-day free trial; consent-based sharing with associations and regulators on Enterprise.",
+    "Decisions about your ATM network, not just a map: how your network is covered, where you stand against other institutions, and how candidate sites compare. Free listing; Monitor with a 14-day free trial once verified; consent-based sharing with associations and regulators on Enterprise.",
   alternates: { canonical: "/operators" },
   openGraph: {
     title: "For banks and ATM operators · GeoATM",
@@ -35,7 +35,7 @@ export const metadata: Metadata = {
 /** Plans: names and prices stay in code; what each includes comes from the messages. */
 const PLANS = [
   { id: "free", name: "Free", price: "$0", min: "", items: 3 },
-  { id: "monitor", name: "Monitor", price: "$12", min: "$150", items: 6, note: true, lead: true },
+  { id: "monitor", name: "Monitor", price: "$12", min: "$150", items: 8, note: true, lead: true },
   { id: "intelligence", name: "Intelligence", price: "$25", min: "$400", items: 6 },
   { id: "enterprise", name: "Enterprise", price: "$35", min: "$1,000", items: 5 },
 ] as const;

@@ -178,7 +178,7 @@
     "sub": "Vea la cobertura de su red, su posición con respecto a otras instituciones y dónde su próximo cajero automático podría marcar la mayor diferencia. Todo ello a partir de su propio inventario e informes, el registro público de cajeros automáticos y las búsquedas en la aplicación GeoATM.",
     "register": "Registrarse",
     "signIn": "Iniciar sesión",
-    "small": "La publicación es gratuita. Monitor comienza con una prueba gratuita de 30 días. Enterprise añade <a>el intercambio de información con asociaciones y organismos reguladores basado en el consentimiento</a>.",
+    "small": "La publicación es gratuita. Monitor comienza con una prueba gratuita de 14 días al verificar su organización. Enterprise añade <a>el intercambio de información con asociaciones y organismos reguladores basado en el consentimiento</a>.",
     "devicesAlt": "El portal del operador GeoATM en una tableta muestra la red de cajeros automáticos de un banco en todo Londres, incluyendo otras instituciones, zonas sin cobertura y áreas sin cobertura; y en un teléfono, muestra la disponibilidad con excepciones, ubicaciones de la competencia y problemas de los clientes.",
     "devicesCaption": "El portal del operador. Datos ilustrativos.",
     "decisionsTitle": "Tres decisiones, una red",
@@ -296,9 +296,11 @@
           "3": "Cajeros automáticos de otras instituciones cerca del suyo",
           "4": "Lo que los clientes reportan en sus cajeros automáticos",
           "5": "Compara dos redes o dos sitios web en tu país.",
-          "6": "Enviar correcciones a OpenStreetMap"
+          "6": "Enviar correcciones a OpenStreetMap",
+          "7": "Envío por correo: su sistema de monitoreo envía el informe diario directamente",
+          "8": "Alertas a Microsoft Teams, Slack o sus propios sistemas"
         },
-        "note": "Prueba gratuita de 30 días, desde el día en que se registra",
+        "note": "Prueba gratuita de 14 días, desde el día en que se verifica su organización",
         "cta": "Empezar la prueba gratuita"
       },
       "intelligence": {
@@ -332,16 +334,16 @@
         "body": "Díganos quién es y elija un plan. Su cuenta se abre al instante."
       },
       "verification": {
-        "title": "Perfil oficial (opcional)",
-        "body": "Para mostrar sus cajeros y su estado en vivo en el mapa público como su operador, o para compartir con reguladores, verifíquese con <gv></gv>: demuestre su dominio de correo y una persona de su organización, localizada de forma independiente, lo confirma."
+        "title": "Verifique su organización",
+        "body": "Demuestre su dominio de correo con <gv></gv> mediante un solo registro DNS. Si coincide con su institución, queda verificado automáticamente: sus cajeros pueden aparecer en el mapa público como su operador y puede compartir con reguladores."
       },
       "portal": {
         "title": "Portal del operador",
         "body": "Añada sus cajeros; quedan privados en su cuenta. Cada uno se contrasta con el registro público y con los listados de otras instituciones."
       },
       "trial": {
-        "title": "Prueba gratuita de 30 días",
-        "body": "Monitor, desde el día en que se registra. El portal lleva la cuenta de lo que encontró y de lo que usted corrigió."
+        "title": "Prueba gratuita de 14 días",
+        "body": "Monitor, desde el día en que se verifica su organización. El portal lleva la cuenta de lo que encontró y de lo que usted corrigió."
       },
       "subscription": {
         "title": "Suscripción",
@@ -351,7 +353,7 @@
     "trust": {
       "badge": "Verificado por <gv></gv>",
       "title": "Instituciones verificadas, afirmaciones contrastadas",
-      "body": "Antes de que un banco pueda publicar, debe demostrar que controla su dominio de correo electrónico y que una persona del banco, independiente del solicitante, lo confirma. Cada cajero automático que añade se coteja con el mapa público y los listados de otras instituciones; un cajero automático en disputa permanece fuera del mapa hasta que se resuelva el problema. Cada decisión se registra en <b><gv></gv></b>, el servicio de verificación de la red GEO. No se trata de una licencia bancaria. Una vez verificada, una institución es reconocida en todos los productos GEO.",
+      "body": "Antes de que un banco pueda publicar, debe demostrar que controla su dominio de correo electrónico, y ese dominio debe coincidir con la institución registrada; si no coincide, GeoATM lo revisa antes de publicar nada. Cada cajero automático que añade se coteja con el mapa público y los listados de otras instituciones; un cajero automático en disputa permanece fuera del mapa hasta que se resuelva el problema. Cada decisión se registra en <b><gv></gv></b>, el servicio de verificación de la red GEO. No se trata de una licencia bancaria. Una vez verificada, una institución es reconocida en todos los productos GEO.",
       "dataTitle": "Tus datos siguen siendo tuyos.",
       "dataBody": "Los informes de estado, las cargas de datos y los resultados solo son visibles para su organización y el equipo GeoATM. Otras instituciones solo ven sus cajeros automáticos como ubicaciones en el mapa público, a menos que usted decida compartir más información en Enterprise, con su consentimiento. Sus informes de tiempo de actividad, historial y cumplimiento normativo están incluidos en todos los planes."
     },
@@ -360,7 +362,7 @@
       "q1": "¿Necesitamos conectar GeoATM a nuestros cajeros automáticos?",
       "a1": "No. El monitoreo funciona a partir de su inventario de cajeros automáticos y el informe de estado diario que ya genera, comparándolo con el registro público de cajeros automáticos. Conectar su propio sistema de monitoreo directamente es algo que analizamos con usted en Enterprise.",
       "q2": "¿Qué establece la verificación?",
-      "a2": "Que su organización controle su dominio de correo electrónico y que una persona de la misma, a quien encontramos de forma independiente, confirmara que usted está autorizado para actuar en su nombre. No se trata de una licencia bancaria; cuando un organismo regulador publica una lista, el registro la muestra por separado.",
+      "a2": "Que su organización controle su dominio de correo electrónico y que ese dominio coincida con la institución registrada (o, si no coincide, que GeoATM lo haya revisado). No se trata de una licencia bancaria; cuando un organismo regulador publica una lista, el registro la muestra por separado.",
       "q3": "¿Pueden otros bancos ver nuestros datos?",
       "a3": "Solo si lo compartes. Tus informes de estado, cargas y resultados son tuyos. Otras instituciones solo ven tus cajeros automáticos como ubicaciones en el mapa público, al igual que tú ves los suyos, y eso es todo lo que utiliza la comparación de redes. En Enterprise, puedes optar por compartir conjuntos de datos específicos con una organización determinada, bajo los términos que tú definas y que puedas revocar.",
       "q4": "¿Alguna asociación u organismo regulador paga por recibir los datos que compartimos?",
