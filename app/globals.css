@@ -49,6 +49,9 @@ img { max-width: 100%; display: block; }
 .btn:hover { transform: translateY(-1px); }
 .btn-red { background: var(--red); color: #fff; box-shadow: 0 8px 22px rgba(228, 1, 43, .28); }
 .btn-red:hover { background: var(--red-dk); }
+/* Navy: the operators' action (sign-in), set apart from the public red. */
+.btn-navy { background: var(--ink); color: #fff; box-shadow: 0 8px 22px rgba(18, 32, 54, .25); }
+.btn-navy:hover { background: #1d3354; }
 .btn-outline { background: #fff; color: var(--ink); border-color: var(--line); }
 .btn-outline:hover { border-color: var(--red); color: var(--red); }
 .btn-outline-red { background: transparent; color: var(--red); border-color: var(--red); }
