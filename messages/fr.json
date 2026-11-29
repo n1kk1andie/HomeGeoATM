@@ -178,7 +178,7 @@
     "sub": "Découvrez la couverture de votre réseau, comparez-vous aux autres établissements et identifiez les emplacements où votre prochain distributeur automatique de billets pourrait avoir le plus d'impact. Cette analyse repose sur votre propre inventaire, vos rapports, le registre public des distributeurs automatiques et les recherches effectuées dans l'application GeoATM.",
     "register": "S'inscrire",
     "signIn": "Se connecter",
-    "small": "L'inscription est gratuite. Monitor propose un essai gratuit de 30 jours. La version Enterprise ajoute le <a>partage avec consentement avec les associations et les organismes de réglementation</a>.",
+    "small": "L'inscription est gratuite. Monitor propose un essai gratuit de 14 jours dès la vérification de votre organisation. La version Enterprise ajoute le <a>partage avec consentement avec les associations et les organismes de réglementation</a>.",
     "devicesAlt": "Le portail opérateur GeoATM sur tablette, affichant le réseau de guichets automatiques d'une banque à travers Londres avec d'autres institutions, les lacunes du réseau et les zones non couvertes, et sur téléphone, affichant la disponibilité avec exceptions, les emplacements des concurrents et les problèmes rencontrés par les clients.",
     "devicesCaption": "Portail opérateur. Données illustratives.",
     "decisionsTitle": "Trois décisions, un réseau",
@@ -296,9 +296,11 @@
           "3": "Distributeurs automatiques d'autres institutions près du vôtre",
           "4": "Ce que les clients signalent à vos guichets automatiques",
           "5": "Comparez deux réseaux, ou deux sites, dans votre pays",
-          "6": "Envoyer les corrections à OpenStreetMap"
+          "6": "Envoyer les corrections à OpenStreetMap",
+          "7": "Envoi par e-mail : votre système de supervision envoie directement le rapport quotidien",
+          "8": "Alertes vers Microsoft Teams, Slack ou vos propres systèmes"
         },
-        "note": "Essai gratuit de 30 jours, dès votre inscription",
+        "note": "Essai gratuit de 14 jours, dès la vérification de votre organisation",
         "cta": "Commencer l'essai gratuit"
       },
       "intelligence": {
@@ -332,16 +334,16 @@
         "body": "Dites-nous qui vous êtes et choisissez une formule. Votre compte s'ouvre immédiatement."
       },
       "verification": {
-        "title": "Profil officiel (facultatif)",
-        "body": "Pour afficher vos guichets et leur état en direct sur la carte publique en tant qu'exploitant, ou pour partager avec les régulateurs, faites-vous vérifier par <gv></gv> : prouvez votre domaine de messagerie, et une personne de votre organisation, trouvée de manière indépendante, vous confirme."
+        "title": "Vérifiez votre organisation",
+        "body": "Prouvez votre domaine de messagerie via <gv></gv> avec un seul enregistrement DNS. S'il correspond à votre institution, vous êtes vérifié automatiquement : vos guichets peuvent apparaître sur la carte publique en tant qu'exploitant et vous pouvez partager avec les régulateurs."
       },
       "portal": {
         "title": "Portail opérateur",
         "body": "Ajoutez vos guichets ; ils restent privés à votre compte. Chacun est vérifié par rapport au registre public et aux annonces des autres établissements."
       },
       "trial": {
-        "title": "essai gratuit de 30 jours",
-        "body": "Monitor, dès votre inscription. Le portail tient le compte de ce qu'il a trouvé et de ce que vous avez corrigé."
+        "title": "Essai gratuit de 14 jours",
+        "body": "Monitor, dès la vérification de votre organisation. Le portail tient le compte de ce qu'il a trouvé et de ce que vous avez corrigé."
       },
       "subscription": {
         "title": "Abonnement",
@@ -351,7 +353,7 @@
     "trust": {
       "badge": "Vérifié par <gv></gv>",
       "title": "Établissements vérifiés, affirmations vérifiées",
-      "body": "Avant qu'une banque puisse publier ses informations, elle doit prouver qu'elle contrôle son domaine de messagerie et une personne au sein de la banque, indépendante du demandeur, confirme ces informations. Chaque distributeur automatique de billets (DAB) ajouté est vérifié par rapport à la carte publique et aux listes d'autres institutions ; un DAB faisant l'objet d'un litige reste hors de la carte jusqu'à résolution du problème. Chaque décision est enregistrée dans <b><gv></gv></b>, le service de vérification du réseau GEO. Il ne s'agit pas d'une licence bancaire. Une fois vérifiée, une institution est reconnue par l'ensemble des produits GEO.",
+      "body": "Avant qu'une banque puisse publier ses informations, elle doit prouver qu'elle contrôle son domaine de messagerie, et ce domaine doit correspondre à l'institution enregistrée ; sinon, GeoATM le vérifie avant toute publication. Chaque distributeur automatique de billets (DAB) ajouté est vérifié par rapport à la carte publique et aux listes d'autres institutions ; un DAB faisant l'objet d'un litige reste hors de la carte jusqu'à résolution du problème. Chaque décision est enregistrée dans <b><gv></gv></b>, le service de vérification du réseau GEO. Il ne s'agit pas d'une licence bancaire. Une fois vérifiée, une institution est reconnue par l'ensemble des produits GEO.",
       "dataTitle": "Vos données restent les vôtres",
       "dataBody": "Les rapports d'état, les chargements et les résultats ne sont visibles que par votre organisation et l'équipe GeoATM. Les autres institutions voient vos distributeurs automatiques uniquement comme leur emplacement sur la carte publique, sauf si vous choisissez de partager davantage d'informations sur le forfait Entreprise, avec votre consentement. Vos rapports de disponibilité, d'historique et de conformité réglementaire sont inclus dans chaque forfait."
     },
@@ -360,7 +362,7 @@
       "q1": "Faut-il connecter GeoATM à nos distributeurs automatiques de billets ?",
       "a1": "Non. Monitor utilise votre inventaire de distributeurs automatiques de billets (DAB) et le rapport d'état quotidien que vous générez déjà, en le comparant aux données publiques des DAB. La connexion directe de votre propre système de surveillance est une option que nous étudions avec vous pour les solutions Enterprise.",
       "q2": "Qu’établit la vérification ?",
-      "a2": "Que votre organisation contrôle son propre domaine de messagerie et qu'une personne en son sein, que nous avons vérifiée indépendamment, a confirmé que vous êtes habilité à agir en son nom. Il ne s'agit pas d'une licence bancaire ; lorsqu'un organisme de réglementation publie une liste, celle-ci figure séparément dans le registre.",
+      "a2": "Que votre organisation contrôle son propre domaine de messagerie et que ce domaine correspond à l'institution enregistrée (ou, à défaut, que GeoATM l'a vérifié). Il ne s'agit pas d'une licence bancaire ; lorsqu'un organisme de réglementation publie une liste, celle-ci figure séparément dans le registre.",
       "q3": "Nos données sont-elles accessibles aux autres banques ?",
       "a3": "Sauf si vous les partagez. Vos rapports d'activité, vos chargements et vos résultats vous appartiennent. Les autres institutions voient vos distributeurs automatiques uniquement comme des emplacements sur la carte publique, comme vous voyez les leurs, et c'est tout ce que prend en compte une comparaison de réseau. Sur Enterprise, vous pouvez choisir de partager des ensembles de données spécifiques avec une organisation désignée, selon des conditions que vous définissez et que vous pouvez révoquer.",
       "q4": "Une association ou un organisme de réglementation paie-t-il pour recevoir les données que nous partageons ?",
