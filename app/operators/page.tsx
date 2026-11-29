@@ -214,6 +214,7 @@ export default async function ProductPage() {
               </div>
             ))}
           </div>
+          <p className="pp-small center" style={{ marginTop: 20 }}>{t.rich("alreadyRegistered", { a: (c) => <a href={SIGN_IN_URL} target="_blank" rel="noopener noreferrer">{c}</a> })}</p>
         </div>
       </section>
 
