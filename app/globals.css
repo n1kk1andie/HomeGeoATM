@@ -325,6 +325,11 @@ img { max-width: 100%; display: block; }
   .nav-lang { padding: 8px 9px !important; }
   .nav-lang > span { display: none; }
   .nav-logo img { height: 38px; }
+  /* Phones: the logo keeps its line; the buttons take the row beneath it. */
+  .nav-inner { height: auto; flex-wrap: wrap; row-gap: 8px; padding-top: 10px; padding-bottom: 10px; }
+  .nav-logo { flex-shrink: 0; }
+  .nav-actions { width: 100%; margin-left: 0; justify-content: flex-end; flex-wrap: wrap; row-gap: 6px; }
+  .nav-cta svg { display: none; }
 }
 
 /* ---------- email updates (footer) ---------- */
