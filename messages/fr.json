@@ -11,6 +11,7 @@
     "primary": "Primaire",
     "open": "Ouvrir GeoATM",
     "signIn": "Se connecter",
+    "operatorSignIn": "Connexion exploitant",
     "language": "Langue"
   },
   "home": {

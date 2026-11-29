@@ -11,6 +11,7 @@
     "primary": "Primario",
     "open": "Abrir GeoATM",
     "signIn": "Iniciar sesión",
+    "operatorSignIn": "Acceso para operadores",
     "language": "Idioma"
   },
   "home": {

@@ -24,7 +24,7 @@ export default async function SiteHeader({ current }: { current: string }) {
             </a>
           ))}
         </nav>
-        <NavActions />
+        <NavActions operators={current === "operators"} />
       </div>
     </header>
   );
