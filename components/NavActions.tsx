@@ -23,7 +23,7 @@ export default async function NavActions({ operators = false }: { operators?: bo
           {t("open")} <IconExternal />
         </a>
       )}
-      <a className={`btn ${operators ? "btn-red" : "btn-outline"} nav-cta`} href={SIGN_IN_URL} target="_blank" rel="noopener noreferrer">
+      <a className="btn btn-navy nav-cta" href={SIGN_IN_URL} target="_blank" rel="noopener noreferrer">
         {t("operatorSignIn")}
       </a>
     </div>
