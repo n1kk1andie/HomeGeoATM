@@ -8,11 +8,7 @@ import LanguagePicker from "@/components/LanguagePicker";
 export const APP_URL = "https://geoatm.app";
 export const SIGN_IN_URL = "https://admin.geoatm.app/signin";
 
-/**
- * On the operators page the public finder isn't offered: operator sign-in is
- * the one action. Elsewhere the finder leads and the sign-in is labelled as the
- * operators', so nobody takes it for a consumer login.
- */
+/** On the operators page the public finder isn't offered; sign-in is the one action there. */
 export default async function NavActions({ operators = false }: { operators?: boolean }) {
   const t = await getTranslations("nav");
   return (
@@ -23,8 +19,8 @@ export default async function NavActions({ operators = false }: { operators?: bo
           {t("open")} <IconExternal />
         </a>
       )}
-      <a className="btn btn-navy nav-cta" href={SIGN_IN_URL} target="_blank" rel="noopener noreferrer">
-        {t("operatorSignIn")}
+      <a className="btn btn-outline nav-cta" href={SIGN_IN_URL} target="_blank" rel="noopener noreferrer">
+        {t("signIn")}
       </a>
     </div>
   );
