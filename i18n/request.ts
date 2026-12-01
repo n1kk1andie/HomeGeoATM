@@ -21,7 +21,7 @@ function merge(base: Messages, over: Messages): Messages {
 }
 
 export default getRequestConfig(async () => {
-  let locale = resolveLanguage({ cookie: cookies().get(LANGUAGE_COOKIE)?.value, acceptLanguage: headers().get("accept-language") });
+  let locale = resolveLanguage({ cookie: (await cookies()).get(LANGUAGE_COOKIE)?.value, acceptLanguage: (await headers()).get("accept-language") });
   let messages: Messages = en as Messages;
   if (locale !== "en") {
     try {

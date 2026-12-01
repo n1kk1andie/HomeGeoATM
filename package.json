@@ -7,13 +7,12 @@
     "dev": "next dev",
     "build": "node scripts/sync-messages.mjs messages --soft && next build",
     "start": "next start",
-    "lint": "next lint",
     "test": "node --test test/*.test.ts"
   },
   "dependencies": {
     "@vercel/analytics": "^1.4.1",
-    "next": "^14.2.0",
-    "next-intl": "^3.26.5",
+    "next": "^16.4.5",
+    "next-intl": "^4.16.2",
     "react": "^18.3.0",
     "react-dom": "^18.3.0"
   },
