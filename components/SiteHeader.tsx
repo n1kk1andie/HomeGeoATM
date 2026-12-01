@@ -24,7 +24,7 @@ export default async function SiteHeader({ current }: { current: string }) {
             </a>
           ))}
         </nav>
-        <NavActions operators={current === "operators"} />
+        <NavActions operators={current === "operators"} links={NAV.map((n) => ({ href: n.href, label: t(n.id), on: n.id === current }))} />
       </div>
     </header>
   );

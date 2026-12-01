@@ -58,7 +58,7 @@ export default async function HomePage() {
               </a>
             ))}
           </nav>
-          <NavActions />
+          <NavActions links={NAV.map((n) => ({ href: n.href, label: tn(n.id), on: n.id === "home" }))} />
         </div>
       </header>
 

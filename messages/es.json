@@ -11,7 +11,8 @@
     "primary": "Primario",
     "open": "Abrir GeoATM",
     "signIn": "Iniciar sesión",
-    "language": "Idioma"
+    "language": "Idioma",
+    "menu": "Menú"
   },
   "home": {
     "faq": {
