@@ -1,9 +1,10 @@
 import type { Metadata, Viewport } from "next";
-import { Analytics } from "@vercel/analytics/react";
 import "./globals.css";
 import { NextIntlClientProvider } from "next-intl";
 import { getLocale, getMessages } from "next-intl/server";
 import { dirOf } from "@/lib/language/languages";
+import SiteAnalytics from "@/components/SiteAnalytics";
+import { COUNTER_LOADER, PRIVACY_TRUST_SITE, PRIVACY_TRUST_SRC } from "@/lib/privacyTrust";
 
 const SITE = "https://home.geoatm.app";
 const APP = "https://geoatm.app";
@@ -132,9 +133,12 @@ export default async function RootLayout({ children }: { children: React.ReactNo
       </head>
       <body>
         <NextIntlClientProvider locale={locale} messages={messages}>{children}</NextIntlClientProvider>
-        <Analytics />
-        {/* Visit counter (no cookies; no IP address is kept): executive.pulsus.tech/t.js */}
-        <script src="https://executive.pulsus.tech/t.js" async />
+        {/* Vercel Web Analytics and the Pulsus visit counter (no cookies; no IP address is kept):
+            both stay out if Analytics was turned off in the Privacy & Trust panel (lib/privacyTrust.ts). */}
+        <SiteAnalytics />
+        <script dangerouslySetInnerHTML={{ __html: COUNTER_LOADER }} />
+        {/* The floating Privacy & Trust button (public/privacy-widget.js). */}
+        <script src={PRIVACY_TRUST_SRC} data-site={PRIVACY_TRUST_SITE} defer />
       </body>
     </html>
   );
