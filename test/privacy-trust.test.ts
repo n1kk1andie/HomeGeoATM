@@ -13,7 +13,7 @@ import { readFileSync } from "node:fs";
 import vm from "node:vm";
 import { COUNTER_LOADER, PRIVACY_TRUST_SITE, PRIVACY_TRUST_SRC, analyticsOn } from "../lib/privacyTrust.ts";
 
-const PRIVACY_TRUST_SHA256 = "aa66d158eeb7a6f904df6e246f0114c511940b10e0c47b413b604fd19fb68e33";
+const PRIVACY_TRUST_SHA256 = "932312fb1225756dadef82ebb1e45fa7905eceb2676f9753ac7063d5e754ab1f";
 // Byte for byte the loader in Pulsus-about (tests/privacy-trust.test.mjs) and tumblehill-holdings (src/lib/privacyTrust.ts).
 const SHARED_LOADER =
   '/* Pulsus visit counter (executive.pulsus.tech/t.js). Not loaded if Analytics was turned off in the Privacy & Trust panel: cookie pz_analytics=off, see privacy-widget.js. */(function(d){if(/(?:^|;\\s*)pz_analytics=off(?:;|$)/.test(d.cookie))return;var s=d.createElement("script");s.src="https://executive.pulsus.tech/t.js";s.async=true;d.head.appendChild(s)})(document);';
@@ -209,9 +209,9 @@ test("the status line reads the public status answer", () => {
     assert.equal(pt.statusLine(null, site), "", site);
   }
   assert.equal(L("nope"), "");
-  // The full status page, at the site's own section where it has one.
-  for (const [site, href] of [["pulsus", "#grp-pulsus"], ["geoatm", "#grp-geo"], ["geoev", "#grp-geo"]]) assert.ok(widgetSrc.includes(`anchor: "${href}"`) && new RegExp(`\\n    ${site}: \\{[^}]*anchor: "${href}"`).test(widgetSrc), site);
-  assert.ok(widgetSrc.includes(`'<a class="go" href="' + esc(STATUS_PAGE + ((cfg.status && cfg.status.anchor) || "")) + '">See system status</a>`));
+  // The status page filtered to the brand's services (?for=<brand>; both Geo sites share ?for=geo).
+  for (const [site, href] of [["pulsus", "?for=pulsus"], ["geoatm", "?for=geo"], ["geoev", "?for=geo"]]) assert.ok(widgetSrc.includes(`link: "${href}"`) && new RegExp(`\\n    ${site}: \\{[^}]*link: "\\${href}"`).test(widgetSrc), site);
+  assert.ok(widgetSrc.includes(`'<a class="go" href="' + esc(STATUS_PAGE + ((cfg.status && cfg.status.link) || "")) + '">See system status</a>`));
 });
 
 test("the page's Content-Security-Policy lets the panel fetch the status and run", () => {
