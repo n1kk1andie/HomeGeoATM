@@ -38,8 +38,8 @@ export default async function SiteFooter() {
               { label: t("support"), href: `mailto:${CONTACT_EMAIL}` },
               { label: t("privacy"), href: "https://geoatm.app/legal/GeoATM-Privacy-Policy.pdf" },
               { label: t("terms"), href: "https://geoatm.app/legal/GeoATM-Terms-of-Use.pdf" },
-              { label: t("trustCenter"), href: "https://www.tumblehillholdings.com/trust" },
-              { label: t("serviceStatus"), href: "https://www.tumblehillholdings.com/trust/status" },
+              { label: t("trustCenter"), href: "/trust" },
+              { label: t("serviceStatus"), href: "/status" },
             ]}
           />
           <FooterCol
