@@ -8,7 +8,7 @@ import { COUNTER_LOADER, PRIVACY_TRUST_SITE, PRIVACY_TRUST_SRC } from "@/lib/pri
 
 const SITE = "https://home.geoatm.app";
 const APP = "https://geoatm.app";
-const TITLE = "GeoATM — Know where cash is, before you go";
+const TITLE = "GeoATM: The World's ATM Finder";
 const DESC =
   "GeoATM helps people find nearby ATMs, see community-reported status where available, and choose the best place to withdraw cash with confidence — across 219 countries and territories.";
 
