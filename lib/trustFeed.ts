@@ -20,7 +20,9 @@ export const TRUST_ORIGIN = "https://www.tumblehillholdings.com/trust";
 export const FULL_TRUST_CENTER = TRUST_ORIGIN;
 export const ALL_SERVICES = `${TRUST_ORIGIN}/status`;
 export const BRAND_STATUS = `${TRUST_ORIGIN}/status?for=${BRAND}`;
-const FEED_URL = `https://www.tumblehillholdings.com/api/trust/content?for=${BRAND}`;
+// &rev= names the content edition: bumping it makes the site read the new
+// content at once instead of waiting for its cached copy to expire.
+const FEED_URL = `https://www.tumblehillholdings.com/api/trust/content?for=${BRAND}&rev=2`;
 const STATUS_URL = `https://executive.pulsus.tech/api/public/status?for=${BRAND}`;
 /** The services this site's status page shows (the monitor's component ids). */
 export const STATUS_IDS = ["geoatm", "geoatm-home", "geoev", "geoev-home"];
@@ -366,9 +368,9 @@ async function getJson(url: string, revalidate: number): Promise<unknown> {
   }
 }
 
-/** The Trust Center content, cached for an hour; null if it can't be read. */
+/** The Trust Center content, cached for five minutes; null if it can't be read. */
 export async function getTrustFeed(): Promise<TrustFeed | null> {
-  return parseFeed(await getJson(feedUrl(), 3600));
+  return parseFeed(await getJson(feedUrl(), 300));
 }
 
 /** This site's services' status, cached for a minute; null if it can't be read. */

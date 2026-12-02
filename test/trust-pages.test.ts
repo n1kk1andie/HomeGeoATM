@@ -120,12 +120,12 @@ test("both are read from the central source; a local stand-in only on this machi
   try {
     delete process.env.TRUST_FEED_URL;
     delete process.env.STATUS_FEED_URL;
-    assert.equal(feedUrl(), "https://www.tumblehillholdings.com/api/trust/content?for=geo");
+    assert.equal(feedUrl(), "https://www.tumblehillholdings.com/api/trust/content?for=geo&rev=2");
     assert.equal(statusUrl(), "https://executive.pulsus.tech/api/public/status?for=geo");
     process.env.TRUST_FEED_URL = "http://localhost:3100/api/trust/content?for=geo";
     assert.equal(feedUrl(), "http://localhost:3100/api/trust/content?for=geo");
     process.env.VERCEL = "1";
-    assert.equal(feedUrl(), "https://www.tumblehillholdings.com/api/trust/content?for=geo");
+    assert.equal(feedUrl(), "https://www.tumblehillholdings.com/api/trust/content?for=geo&rev=2");
     process.env.STATUS_FEED_URL = "http://evil.example/status";
     assert.equal(statusUrl(), "https://executive.pulsus.tech/api/public/status?for=geo");
   } finally {
