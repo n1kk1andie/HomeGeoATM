@@ -235,12 +235,14 @@ export default async function TrustCenter({ feed }: { feed: TrustFeed | null }) 
             <span>
               <Badge a="independent" labels={L} /> {feed.legend.independent}
             </span>
-            <span>
-              <Badge a="planned" labels={L} /> {feed.legend.planned}
-            </span>
+            {feed.legend.planned ? (
+              <span>
+                <Badge a="planned" labels={L} /> {feed.legend.planned}
+              </span>
+            ) : null}
           </div>
           <p className="tc-small" lang="en">
-            {feed.verificationNote} Last reviewed {feed.reviewed.iso ? <time dateTime={feed.reviewed.iso}>{feed.reviewed.text}</time> : feed.reviewed.text}.
+            {feed.verificationNote ? `${feed.verificationNote} ` : ""}Last reviewed {feed.reviewed.iso ? <time dateTime={feed.reviewed.iso}>{feed.reviewed.text}</time> : feed.reviewed.text}.
           </p>
           {partOf}
         </div>
