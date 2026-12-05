@@ -13,7 +13,7 @@ import { readFileSync } from "node:fs";
 import vm from "node:vm";
 import { COUNTER_LOADER, PRIVACY_TRUST_SITE, PRIVACY_TRUST_SRC, analyticsOn } from "../lib/privacyTrust.ts";
 
-const PRIVACY_TRUST_SHA256 = "b87ad521fe999bff4a9f45ca5de4ede6209986bc6c1887f1929f0c14f412c89d";
+const PRIVACY_TRUST_SHA256 = "ac0ea80896c2bee0098ae7c994c2980c14102c02f65f987a19e58cb88b224930";
 // Byte for byte the loader in Pulsus-about (tests/privacy-trust.test.mjs) and tumblehill-holdings (src/lib/privacyTrust.ts).
 const SHARED_LOADER =
   '/* Pulsus visit counter (executive.pulsus.tech/t.js). Not loaded if Analytics was turned off in the Privacy & Trust panel: cookie pz_analytics=off, see privacy-widget.js. */(function(d){if(/(?:^|;\\s*)pz_analytics=off(?:;|$)/.test(d.cookie))return;var s=d.createElement("script");s.src="https://executive.pulsus.tech/t.js";s.async=true;d.head.appendChild(s)})(document);';
@@ -99,7 +99,8 @@ test("GeoATM's panel: its privacy policy, the Trust Center, Status and the live 
   assert.match(cfg, /privacy: "https:\/\/www\.geoatm\.app\/privacy"/);
   assert.match(cfg, /liveStatus: true/);
   assert.match(cfg, /analytics: COUNTER_AND_VERCEL/);
-  assert.match(widgetSrc, /COUNTER_AND_VERCEL = "Our own Pulsus visit counter and Vercel Web Analytics count page views/);
+  assert.match(widgetSrc, /COUNTER_AND_VERCEL = "Our own visit counter and Vercel Web Analytics count page views/);
+  assert.ok(!/Pulsus/.test(cfg) && !/Pulsus visit counter/.test(widgetSrc), "no Pulsus in what the Geo home page shows");
   assert.ok(widgetSrc.includes('TRUST = "https://www.tumblehillholdings.com/trust"'));
   assert.ok(widgetSrc.includes('STATUS_PAGE = TRUST + "/status"'));
   assert.ok(widgetSrc.includes(":host([data-site=geoatm]){--bg:#fff;--tx:#122036;"), "navy and red");
