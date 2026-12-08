@@ -1,4 +1,4 @@
-import { getTranslations } from "next-intl/server";
+import { getLocale, getTranslations } from "next-intl/server";
 import Subscribe from "@/components/Subscribe";
 import PlayBadge from "@/components/PlayBadge";
 import RatingIcons from "@/components/RatingIcons";
@@ -10,8 +10,15 @@ const CONTACT_EMAIL = "info@geoatm.app";
 const PARTICIPATE_MAILTO = `mailto:${CONTACT_EMAIL}?subject=GeoATM%20Participation%20Enquiry`;
 const ext = { target: "_blank", rel: "noopener noreferrer" } as const;
 
+// GeoATM's ATM pages by city, in the visitor's language where written
+// (Portuguese there is Portugal's, so Brazilian Portuguese gets English).
+const CITY_LANGS = ["fr", "de", "nl", "pt", "es", "it"];
+const byCityUrl = (locale: string) =>
+  CITY_LANGS.includes(locale) ? `https://www.geoatm.app/${locale}/atms` : "https://www.geoatm.app/atms";
+
 export default async function SiteFooter() {
   const t = await getTranslations("footer");
+  const locale = await getLocale();
   const link = (href: string) => (chunks: React.ReactNode) => <a href={href} {...ext}>{chunks}</a>;
   return (
     <>
@@ -35,6 +42,7 @@ export default async function SiteFooter() {
             links={[
               { label: t("open"), href: APP_URL },
               { label: t("faq"), href: "/#faq" },
+              { label: t("byCity"), href: byCityUrl(locale) },
               { label: t("support"), href: `mailto:${CONTACT_EMAIL}` },
               { label: t("privacy"), href: "https://geoatm.app/legal/GeoATM-Privacy-Policy.pdf" },
               { label: t("terms"), href: "https://geoatm.app/legal/GeoATM-Terms-of-Use.pdf" },
