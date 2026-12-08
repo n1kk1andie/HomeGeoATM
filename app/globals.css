@@ -513,9 +513,12 @@ img { max-width: 100%; display: block; }
 /* Plans: four in a row only when they fit; two in a row between tablet and desktop. */
 @media (max-width: 1180px) and (min-width: 561px) { .pp-plans { grid-template-columns: 1fr 1fr; } }
 /* Long words (German especially) break with a hyphen instead of pushing the page sideways. */
-.pp-hero h1, .pp-feature h3 { hyphens: auto; overflow-wrap: anywhere; }
+.pp-hero h1, .pp-feature h3 { overflow-wrap: anywhere; }
 .pp-hero-grid > *, .pp-grid > * { min-width: 0; }
 /* Same as home.geoev.app: long button labels wrap, plan columns can shrink, long plan names hyphenate. */
 .pp-hero .hero-btns .btn { white-space: normal; max-width: 100%; text-align: center; }
 .pp-plans > *, .pp-sharing > * { min-width: 0; }
-.pp-plan-name, .pp-sharing-points h3 { hyphens: auto; overflow-wrap: anywhere; }
+.pp-plan-name, .pp-sharing-points h3 { overflow-wrap: anywhere; }
+html[lang="de"] :is(.pp-hero h1, .pp-feature h3, .pp-plan-name, .pp-sharing-points h3) { hyphens: auto; }
+/* The operators hero text starts at the same height as the homepage's, whatever the heading's length. */
+@media (min-width: 901px) { .pp-hero-grid > :first-child { align-self: start; } }

@@ -174,8 +174,8 @@
     "error": "Une erreur s'est produite. Veuillez réessayer."
   },
   "operators": {
-    "title1": "Décisions concernant votre réseau de guichets automatiques,",
-    "title2": "Pas seulement une carte.",
+    "title1": "Votre réseau,",
+    "title2": "votre monde.",
     "sub": "Découvrez la couverture de votre réseau, comparez-vous aux autres établissements et identifiez les emplacements où votre prochain distributeur automatique de billets pourrait avoir le plus d'impact. Cette analyse repose sur votre propre inventaire, vos rapports, le registre public des distributeurs automatiques et les recherches effectuées dans l'application GeoATM.",
     "register": "S'inscrire",
     "signIn": "Se connecter",
