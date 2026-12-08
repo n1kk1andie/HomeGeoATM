@@ -66,7 +66,6 @@ export default async function ProductPage() {
       <section className="pp-hero">
         <div className="wrap pp-hero-grid">
           <div>
-            <div className="pp-eyebrow">{t("eyebrow")}</div>
             <h1>
               {t("title1")}
               <br />
