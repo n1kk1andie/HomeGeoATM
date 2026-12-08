@@ -1,12 +1,17 @@
 import { getTranslations } from "next-intl/server";
 import NavActions from "@/components/NavActions";
 
-// The GeoATM site header for pages other than the homepage: links back to the homepage's sections.
+// The GeoATM site header for pages other than the homepage: the homepage's
+// header exactly (same links, language, Open GeoATM, Sign In), so moving
+// between pages never feels like a different site. Links go back to the
+// homepage's sections.
 const NAV = [
   { id: "home", href: "/" },
+  { id: "about", href: "/#about" },
   { id: "how", href: "/#how" },
   { id: "operators", href: "/operators" },
   { id: "faq", href: "/#faq" },
+  { id: "contact", href: "/#contact" },
 ] as const;
 
 export default async function SiteHeader({ current }: { current: string }) {
@@ -24,7 +29,7 @@ export default async function SiteHeader({ current }: { current: string }) {
             </a>
           ))}
         </nav>
-        <NavActions operators={current === "operators"} links={NAV.map((n) => ({ href: n.href, label: t(n.id), on: n.id === current }))} />
+        <NavActions links={NAV.map((n) => ({ href: n.href, label: t(n.id), on: n.id === current }))} />
       </div>
     </header>
   );
