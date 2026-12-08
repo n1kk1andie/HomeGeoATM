@@ -30,5 +30,14 @@ export default getRequestConfig(async () => {
       locale = "en";
     }
   }
-  return { locale, messages, onError: () => {}, getMessageFallback: ({ key }) => key };
+  // A translation that can't be shown (for example a broken link marker) falls
+  // back to the English line, without its markers, never to the line's name.
+  const english = (namespace: string | undefined, key: string): string => {
+    const v = [...(namespace ? namespace.split(".") : []), ...key.split(".")].reduce<unknown>(
+      (o, k) => (o && typeof o === "object" ? (o as Messages)[k] : undefined),
+      en,
+    );
+    return typeof v === "string" ? v.replace(/<\/?[A-Za-z]+>/g, "") : key;
+  };
+  return { locale, messages, onError: () => {}, getMessageFallback: ({ namespace, key }) => english(namespace, key) };
 });
