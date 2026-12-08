@@ -488,3 +488,30 @@ img { max-width: 100%; display: block; }
 .pp-trust-ic { width: 76px; height: 76px; border-radius: 50%; box-shadow: 0 10px 24px rgba(228, 1, 43, .22); }
 .pp-trust-ic svg { width: 34px; height: 34px; }
 @media (max-width: 900px) { .pp-trust { grid-template-columns: 76px 1fr; } }
+
+/* Header in every language: the logo never shrinks, and the links go into the menu before they run out of room.
+   Longer languages use slightly tighter links on desktop; each folds into the menu at its own width. */
+.nav-logo { flex-shrink: 0; }
+.nav-links { gap: 25px; }
+@media (min-width: 901px) {
+  html:is([lang="fr"], [lang="de"], [lang="es"], [lang="pt-BR"], [lang="hi"]) .nav-inner { gap: 14px; }
+  html:is([lang="fr"], [lang="de"], [lang="es"], [lang="pt-BR"], [lang="hi"]) .nav-logo img { height: 50px; }
+  html:is([lang="fr"], [lang="de"], [lang="es"], [lang="pt-BR"], [lang="hi"]) .nav-links { gap: 13px; }
+  html:is([lang="fr"], [lang="de"], [lang="es"], [lang="pt-BR"], [lang="hi"]) .nav-links a { font-size: 14px; }
+  html:is([lang="fr"], [lang="de"], [lang="es"], [lang="pt-BR"], [lang="hi"]) .nav-actions { margin-left: 0; gap: 8px; }
+  html:is([lang="fr"], [lang="de"], [lang="es"], [lang="pt-BR"], [lang="hi"]) .nav-cta { padding: 9px 12px; font-size: 13.5px; }
+  html:is([lang="fr"], [lang="de"], [lang="es"], [lang="pt-BR"], [lang="hi"]) .nav-cta svg { display: none; }
+}
+@media (max-width: 1184px) { html[lang="es"] .nav-links { display: none; } html[lang="es"] .nav-menu { display: block; } html[lang="es"] .nav-actions { margin-left: auto; } }
+@media (max-width: 1159px) { html[lang="de"] .nav-links { display: none; } html[lang="de"] .nav-menu { display: block; } html[lang="de"] .nav-actions { margin-left: auto; } }
+@media (max-width: 1134px) { html[lang="fr"] .nav-links { display: none; } html[lang="fr"] .nav-menu { display: block; } html[lang="fr"] .nav-actions { margin-left: auto; } }
+@media (max-width: 1099px) { html[lang="pt-BR"] .nav-links { display: none; } html[lang="pt-BR"] .nav-menu { display: block; } html[lang="pt-BR"] .nav-actions { margin-left: auto; } }
+@media (max-width: 1064px) { html[lang="hi"] .nav-links { display: none; } html[lang="hi"] .nav-menu { display: block; } html[lang="hi"] .nav-actions { margin-left: auto; } }
+@media (max-width: 1079px) { html[lang="en"] .nav-links { display: none; } html[lang="en"] .nav-menu { display: block; } html[lang="en"] .nav-actions { margin-left: auto; } }
+@media (max-width: 1039px) { html[lang="ar"] .nav-links { display: none; } html[lang="ar"] .nav-menu { display: block; } html[lang="ar"] .nav-actions { margin-left: auto; } }
+@media (max-width: 985px) { html[lang="zh-Hans"] .nav-links { display: none; } html[lang="zh-Hans"] .nav-menu { display: block; } html[lang="zh-Hans"] .nav-actions { margin-left: auto; } }
+/* Plans: four in a row only when they fit; two in a row between tablet and desktop. */
+@media (max-width: 1180px) and (min-width: 561px) { .pp-plans { grid-template-columns: 1fr 1fr; } }
+/* Long words (German especially) break with a hyphen instead of pushing the page sideways. */
+.pp-hero h1, .pp-feature h3 { hyphens: auto; overflow-wrap: anywhere; }
+.pp-hero-grid > *, .pp-grid > * { min-width: 0; }
