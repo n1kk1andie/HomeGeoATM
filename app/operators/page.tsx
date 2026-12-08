@@ -9,7 +9,7 @@ import Image from "next/image";
 import SiteHeader from "@/components/SiteHeader";
 import SiteFooter from "@/components/SiteFooter";
 import { getTranslations } from "next-intl/server";
-import { IconArrowRight, IconBank, IconCheck, IconMap, IconNetwork, IconShield } from "@/components/icons";
+import { IconArrowRight, IconBank, IconCheck, IconChevron, IconMap, IconNetwork, IconShield } from "@/components/icons";
 
 const REGISTER_URL = "https://admin.geoatm.app/apply";
 const SIGN_IN_URL = "https://admin.geoatm.app/signin";
@@ -265,6 +265,7 @@ export default async function ProductPage() {
               <details key={n} className="faq-item">
                 <summary>
                   <span>{t(`faq.q${n}`)}</span>
+                  <span className="faq-plus" aria-hidden><IconChevron /></span>
                 </summary>
                 <div className="faq-a">{t(`faq.a${n}`)}</div>
               </details>

@@ -479,3 +479,12 @@ img { max-width: 100%; display: block; }
   .pp-devices { margin-right: calc(-1 * clamp(0px, (100vw - 1136px) / 2 - 24px, 200px)); }
   .pp-devices img { max-width: none; }
 }
+
+/* The rest of the operators page uses the homepage's sizes: cards like the audience cards, headings and icons like "Why GeoATM?". */
+.pp-feature, .pp-plan { border-radius: 20px; }
+.pp-feature { padding: 28px; }
+.pp-feature h3, .pp-trust h3, .pp-sharing-points h3 { font-size: 20px; }
+.pp-trust { grid-template-columns: 76px 1fr 76px 1fr; }
+.pp-trust-ic { width: 76px; height: 76px; border-radius: 50%; box-shadow: 0 10px 24px rgba(228, 1, 43, .22); }
+.pp-trust-ic svg { width: 34px; height: 34px; }
+@media (max-width: 900px) { .pp-trust { grid-template-columns: 76px 1fr; } }
