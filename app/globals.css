@@ -472,3 +472,10 @@ img { max-width: 100%; display: block; }
 @media (max-width: 560px) {
   .pp-hero h1 { letter-spacing: -1.6px; }
 }
+
+/* Wide screens: the operators picture takes half the hero and spills into the right margin, like the homepage picture. */
+@media (min-width: 901px) {
+  .pp-hero-grid { grid-template-columns: 1fr 1fr; }
+  .pp-devices { margin-right: calc(-1 * clamp(0px, (100vw - 1136px) / 2 - 24px, 200px)); }
+  .pp-devices img { max-width: none; }
+}
