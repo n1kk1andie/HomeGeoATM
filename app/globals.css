@@ -451,20 +451,14 @@ img { max-width: 100%; display: block; }
 /* GeoTrust and GeoVerify: "Trust" and "Verify" always in GEO green */
 .gname { color: #108B35; }
 
-/* "Download on the App Store": the site's white rounded button with Apple's logo */
-.play-btn { gap: 12px; padding: 9px 22px 9px 18px; text-align: left; }
-.play-btn img { width: 26px; height: auto; display: block; }
-.play-txt { display: flex; flex-direction: column; line-height: 1.05; }
-.play-txt small { font-family: "IBM Plex Sans", sans-serif; font-weight: 600; font-size: 10.5px; letter-spacing: .06em; color: var(--dim); }
-.play-txt b { font-family: "Sora", sans-serif; font-weight: 700; font-size: 18px; color: var(--ink); }
-.play-btn:hover .play-txt b { color: var(--red); }
-.play-btn-sm { padding: 7px 16px 7px 13px; gap: 9px; }
-.play-btn-sm img { width: 20px; }
-.play-btn-sm .play-txt b { font-size: 15px; }
-.play-btn-sm .play-txt small { font-size: 9px; }
 .footer-play { margin-top: 16px; vertical-align: middle; }
 
-/* Google's official Play badge, shown as supplied */
+/* The stores' own badges, shown as supplied. Google's image carries its own clear
+   space (about a sixth of its height top and bottom), so Apple's, which has none,
+   is set smaller to look the same size. */
+.store-badge { display: inline-flex; align-items: center; line-height: 0; }
+.store-badge img { height: 43px; width: auto; display: block; }
+.store-badge-sm img { height: 36px; }
 .play-badge { display: inline-flex; align-items: center; line-height: 0; }
 .play-badge img { height: 64px; width: auto; display: block; }
 .play-badge-sm img { height: 54px; }
