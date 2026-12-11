@@ -462,7 +462,7 @@ img { max-width: 100%; display: block; }
 .play-btn-sm img { width: 20px; }
 .play-btn-sm .play-txt b { font-size: 15px; }
 .play-btn-sm .play-txt small { font-size: 9px; }
-.footer-play { margin-top: 16px; }
+.footer-play { margin-top: 16px; vertical-align: middle; }
 
 /* Google's official Play badge, shown as supplied */
 .play-badge { display: inline-flex; align-items: center; line-height: 0; }
