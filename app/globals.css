@@ -451,7 +451,7 @@ img { max-width: 100%; display: block; }
 /* GeoTrust and GeoVerify: "Trust" and "Verify" always in GEO green */
 .gname { color: #108B35; }
 
-/* "Get it on Google Play": the site's white rounded button with Google's Play logo */
+/* "Download on the App Store": the site's white rounded button with Apple's logo */
 .play-btn { gap: 12px; padding: 9px 22px 9px 18px; text-align: left; }
 .play-btn img { width: 26px; height: auto; display: block; }
 .play-txt { display: flex; flex-direction: column; line-height: 1.05; }
@@ -464,9 +464,11 @@ img { max-width: 100%; display: block; }
 .play-btn-sm .play-txt small { font-size: 9px; }
 .footer-play { margin-top: 16px; }
 
-/* Age ratings under "Get GeoATM updates": the boards' own icons, same height */
-.ratings { display: flex; align-items: center; gap: 12px; margin-top: 16px; flex-wrap: wrap; }
-.ratings img { height: 36px; width: auto; display: block; }
+/* Google's official Play badge, shown as supplied */
+.play-badge { display: inline-flex; align-items: center; line-height: 0; }
+.play-badge img { height: 64px; width: auto; display: block; }
+.play-badge-sm img { height: 54px; }
+
 
 /* Phones: the operators hero heading tightens like the homepage one. */
 @media (max-width: 560px) {

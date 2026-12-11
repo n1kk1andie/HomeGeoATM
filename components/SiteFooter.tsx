@@ -2,7 +2,6 @@ import { getLocale, getTranslations } from "next-intl/server";
 import Subscribe from "@/components/Subscribe";
 import AppStoreBadge from "@/components/AppStoreBadge";
 import PlayBadge from "@/components/PlayBadge";
-import RatingIcons from "@/components/RatingIcons";
 import { IconInstagram, IconLinkedIn, IconFacebook } from "@/components/icons";
 
 // The GeoATM site footer, shared by the home and product pages.
@@ -25,7 +24,7 @@ export default async function SiteFooter() {
     <>
       {/* ---------- Footer ---------- */}
       <footer className="footer">
-        <Subscribe below={<RatingIcons />} />
+        <Subscribe />
         <div className="wrap footer-grid">
           <div className="footer-brand">
             <img src="/geoatm-lockup-white.png" alt={t("logoAlt")} />

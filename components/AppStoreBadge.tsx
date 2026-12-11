@@ -1,7 +1,7 @@
 import { getTranslations } from "next-intl/server";
 
-// "Download on the App Store", styled like PlayBadge (the site's rounded
-// button) with Apple's logo, linking to the GeoATM listing. The same button
+// "Download on the App Store", styled as the site's rounded
+// button with Apple's logo, linking to the GeoATM listing. The same button
 // as GeoEV's home site.
 export const APP_STORE_URL = "https://apps.apple.com/app/id6840096942";
 
