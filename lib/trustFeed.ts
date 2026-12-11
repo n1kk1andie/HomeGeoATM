@@ -360,7 +360,11 @@ async function getJson(url: string, revalidate: number): Promise<unknown> {
       headers: { accept: "application/json" },
       redirect: "error",
       signal: AbortSignal.timeout(TIMEOUT_MS),
-      next: { revalidate },
+      // 0 means "ask every time" (the status): this site's own copy of the
+      // status stopped refreshing and showed the check from its last build,
+      // hours old, while the feed itself was current. The feed is cached at
+      // its own edge for up to five minutes, so asking it each time is cheap.
+      ...(revalidate === 0 ? { cache: "no-store" as const } : { next: { revalidate } }),
     });
     return res.ok ? await res.json() : null;
   } catch {
@@ -373,7 +377,7 @@ export async function getTrustFeed(): Promise<TrustFeed | null> {
   return parseFeed(await getJson(feedUrl(), 300));
 }
 
-/** This site's services' status, cached for a minute; null if it can't be read. */
+/** This site's services' status, asked fresh each time; null if it can't be read. */
 export async function getStatus(): Promise<StatusView | null> {
-  return parseStatus(await getJson(statusUrl(), 60));
+  return parseStatus(await getJson(statusUrl(), 0));
 }

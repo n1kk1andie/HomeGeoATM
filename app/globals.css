@@ -515,3 +515,15 @@ img { max-width: 100%; display: block; }
 html[lang="de"] :is(.pp-hero h1, .pp-feature h3, .pp-plan-name, .pp-sharing-points h3) { hyphens: auto; }
 /* The operators hero text starts at the same height as the homepage's, whatever the heading's length. */
 @media (min-width: 901px) { .pp-hero-grid > :first-child { align-self: start; } }
+
+/* LONG LABELS ON A PHONE. A button never wraps on a wide screen, but the
+   German, French, Spanish and Portuguese labels ("Sehen Sie, was die Betreiber
+   …", "Pour les banques et les opérateurs") are wider than a phone, and a
+   label that cannot wrap made its card and the hero wider than the screen, so
+   the whole page scrolled sideways. Below 560px they wrap and stay centred;
+   grid and flex children may shrink below their longest word. */
+@media (max-width: 560px) {
+  .btn { white-space: normal; text-align: center; max-width: 100%; }
+  .hero-grid > *, .aud-grid > *, .hero-copy, .aud-card { min-width: 0; }
+  .hero-copy h1, .aud-card h3 { overflow-wrap: break-word; hyphens: auto; }
+}
