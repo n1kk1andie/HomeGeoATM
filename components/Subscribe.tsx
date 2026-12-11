@@ -3,11 +3,6 @@
 import { useState, type ReactNode } from "react";
 import { useTranslations } from "next-intl";
 
-const PARISHES = [
-  "Kingston", "St. Andrew", "St. Catherine", "Clarendon", "Manchester", "St. Elizabeth", "Westmoreland",
-  "Hanover", "St. James", "Trelawny", "St. Ann", "St. Mary", "Portland", "St. Thomas",
-];
-
 // "Get GeoATM updates" in the footer: one field, one button.
 export default function Subscribe({ below }: { below?: ReactNode }) {
   const t = useTranslations("subscribe");
@@ -51,10 +46,9 @@ export default function Subscribe({ below }: { below?: ReactNode }) {
           <input id="nl-email" type="email" required autoComplete="email" placeholder="you@example.com"
             value={email} onChange={(e) => setEmail(e.target.value)} />
           <label className="sr-only" htmlFor="nl-area">{t("area")}</label>
-          <select id="nl-area" className="nl-area" value={area} onChange={(e) => setArea(e.target.value)}>
-            <option value="">{t("areaOptional")}</option>
-            {PARISHES.map((p) => <option key={p} value={p}>{p}</option>)}
-          </select>
+          {/* Free text, as on home.geoev.app: visitors are worldwide. The app trims it and keeps at most 60 characters. */}
+          <input id="nl-area" className="nl-area" type="text" maxLength={60} placeholder={t("areaOptional")} autoComplete="address-level2"
+            value={area} onChange={(e) => setArea(e.target.value)} />
           <input className="nl-hp" tabIndex={-1} autoComplete="off" aria-hidden="true"
             value={website} onChange={(e) => setWebsite(e.target.value)} />
           <button className="btn btn-red" type="submit" disabled={state === "busy"}>
