@@ -1,5 +1,7 @@
 import { getLocale, getTranslations } from "next-intl/server";
 import Subscribe from "@/components/Subscribe";
+import { APP_STORE_URL } from "@/components/AppStoreBadge";
+import { PLAY_URL } from "@/components/PlayBadge";
 import { IconInstagram, IconLinkedIn, IconFacebook } from "@/components/icons";
 
 // The GeoATM site footer, shared by the home and product pages.
@@ -38,6 +40,9 @@ export default async function SiteFooter() {
             title={t("consumers")}
             links={[
               { label: t("open"), href: APP_URL },
+              // Plain links here: the stores' badges appear once per page, in the hero (Apple: one badge per layout).
+              { label: t("appStoreAlt"), href: APP_STORE_URL },
+              { label: t("playAlt"), href: PLAY_URL },
               { label: t("faq"), href: "/#faq" },
               { label: t("byCity"), href: byCityUrl(locale) },
               { label: t("support"), href: `mailto:${CONTACT_EMAIL}` },
