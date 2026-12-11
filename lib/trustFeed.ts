@@ -374,7 +374,24 @@ async function getJson(url: string, revalidate: number): Promise<unknown> {
 
 /** The Trust Center content, cached for five minutes; null if it can't be read. */
 export async function getTrustFeed(): Promise<TrustFeed | null> {
-  return parseFeed(await getJson(feedUrl(), 300));
+  const feed = parseFeed(await getJson(feedUrl(), 300));
+  return feed ? ownAddresses(feed) : null;
+}
+
+/** GeoATM's own address. The shared Geo feed names other addresses (the
+ *  other Geo product's, Tumblehill's for document requests); on this site
+ *  every address shown, and every mailto, is GeoATM's own (owner, Dec 2026). */
+export const OWN_EMAIL = "info@geoatm.app";
+const OTHER_ADDRESS = /[A-Za-z0-9._%+-]+@(?:geoatm\.app|geoev\.app|tumblehillholdings\.com|pulsus\.tech)/g;
+export function ownAddresses<T>(value: T): T {
+  if (typeof value === "string") return value.replace(OTHER_ADDRESS, OWN_EMAIL) as T;
+  if (Array.isArray(value)) return value.map((v) => ownAddresses(v)) as T;
+  if (value && typeof value === "object") {
+    const out: Record<string, unknown> = {};
+    for (const [k, v] of Object.entries(value as Record<string, unknown>)) out[k] = ownAddresses(v);
+    return out as T;
+  }
+  return value;
 }
 
 /** This site's services' status, asked fresh each time; null if it can't be read. */
