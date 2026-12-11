@@ -1,5 +1,6 @@
 import { getLocale, getTranslations } from "next-intl/server";
 import Subscribe from "@/components/Subscribe";
+import AppStoreBadge from "@/components/AppStoreBadge";
 import PlayBadge from "@/components/PlayBadge";
 import RatingIcons from "@/components/RatingIcons";
 import { IconInstagram, IconLinkedIn, IconFacebook } from "@/components/icons";
@@ -34,6 +35,7 @@ export default async function SiteFooter() {
               <a href="https://www.instagram.com/tumblehill.labs/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><IconInstagram /></a>
               <a href="https://www.linkedin.com/company/tumblehillholdings/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><IconLinkedIn /></a>
             </div>
+            <AppStoreBadge small className="footer-play" />
             <PlayBadge small className="footer-play" />
           </div>
 
