@@ -5,11 +5,11 @@ import { getTranslations } from "next-intl/server";
 // the GeoATM listing. Placed before the Google Play badge, as Apple asks.
 export const APP_STORE_URL = "https://apps.apple.com/app/id6840096942";
 
-export default async function AppStoreBadge({ small = false, className }: { small?: boolean; className?: string }) {
+export default async function AppStoreBadge({ className }: { className?: string }) {
   const t = await getTranslations("footer");
   return (
     <a
-      className={`store-badge${small ? " store-badge-sm" : ""}${className ? ` ${className}` : ""}`}
+      className={`store-badge${className ? ` ${className}` : ""}`}
       href={APP_STORE_URL}
       target="_blank"
       rel="noopener noreferrer"

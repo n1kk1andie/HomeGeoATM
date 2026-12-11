@@ -451,17 +451,14 @@ img { max-width: 100%; display: block; }
 /* GeoTrust and GeoVerify: "Trust" and "Verify" always in GEO green */
 .gname { color: #108B35; }
 
-.footer-play { margin-top: 16px; vertical-align: middle; }
 
 /* The stores' own badges, shown as supplied. Google's image carries its own clear
    space (about a sixth of its height top and bottom), so Apple's, which has none,
    is set smaller to look the same size. */
 .store-badge { display: inline-flex; align-items: center; line-height: 0; }
 .store-badge img { height: 43px; width: auto; display: block; }
-.store-badge-sm img { height: 36px; }
 .play-badge { display: inline-flex; align-items: center; line-height: 0; }
 .play-badge img { height: 64px; width: auto; display: block; }
-.play-badge-sm img { height: 54px; }
 
 
 /* Phones: the operators hero heading tightens like the homepage one. */
