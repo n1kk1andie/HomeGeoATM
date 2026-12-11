@@ -98,8 +98,11 @@ function Blocks({ blocks, feed }: { blocks: Block[]; feed: TrustFeed }) {
             const withBadge = b.rows.some((r) => r.assurance) && b.columns.length > (b.rows[0]?.cells.length ?? 0);
             return (
               <div key={i} className="tc-table-wrap" role="region" aria-label={b.caption} tabIndex={0}>
-                <table className="tc-table">
-                  <caption className={b.showCaption ? undefined : "tc-sr"}>{b.caption}</caption>
+                {/* A hidden caption is left out rather than visually hidden: Safari ignores
+                    positioning on <caption>, so it would show beside the feed's own heading.
+                    Screen readers still get the name from aria-label. */}
+                <table className="tc-table" aria-label={b.showCaption ? undefined : b.caption}>
+                  {b.showCaption && <caption>{b.caption}</caption>}
                   <thead>
                     <tr>
                       {b.columns.map((c) => (
