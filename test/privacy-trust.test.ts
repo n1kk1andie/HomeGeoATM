@@ -13,7 +13,7 @@ import { readFileSync } from "node:fs";
 import vm from "node:vm";
 import { COUNTER_LOADER, PRIVACY_TRUST_SITE, PRIVACY_TRUST_SRC, analyticsOn } from "../lib/privacyTrust.ts";
 
-const PRIVACY_TRUST_SHA256 = "ac0ea80896c2bee0098ae7c994c2980c14102c02f65f987a19e58cb88b224930";
+const PRIVACY_TRUST_SHA256 = "4bcc7fe13c1a13a7fe7dd3a2732f2800b54818b23d8a04c8e26101ead0aac504";
 // Byte for byte the loader in Pulsus-about (tests/privacy-trust.test.mjs) and tumblehill-holdings (src/lib/privacyTrust.ts).
 const SHARED_LOADER =
   '/* Pulsus visit counter (executive.pulsus.tech/t.js). Not loaded if Analytics was turned off in the Privacy & Trust panel: cookie pz_analytics=off, see privacy-widget.js. */(function(d){if(/(?:^|;\\s*)pz_analytics=off(?:;|$)/.test(d.cookie))return;var s=d.createElement("script");s.src="https://executive.pulsus.tech/t.js";s.async=true;d.head.appendChild(s)})(document);';

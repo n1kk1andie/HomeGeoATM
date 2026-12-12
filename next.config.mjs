@@ -15,7 +15,7 @@ const csp = [
   "style-src 'self' 'unsafe-inline' https://fonts.googleapis.com",
   "font-src 'self' data: https://fonts.gstatic.com",
   "script-src 'self' https://executive.pulsus.tech 'unsafe-inline'",
-  "connect-src 'self' https://executive.pulsus.tech https://fonts.googleapis.com https://fonts.gstatic.com",
+  "connect-src 'self' https://executive.pulsus.tech https://www.tumblehillholdings.com https://fonts.googleapis.com https://fonts.gstatic.com",
   "form-action 'self'",
   "upgrade-insecure-requests",
 ].join("; ");
