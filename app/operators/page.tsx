@@ -100,6 +100,20 @@ export default async function ProductPage() {
         </div>
       </section>
 
+      {/* Where an invitation to claim a listing lands (home.geoatm.app/operators#claim):
+          sign up on Free, claim the ATMs in the portal; Monitor's trial starts at verification. */}
+      <section className="section pp-band" id="claim">
+        <div className="wrap center">
+          <h2 className="center">{t("claim.title")}</h2>
+          <p className="pp-plans-lead">{t("claim.body")}</p>
+          <p className="pp-plans-lead">{t("claim.reports")}</p>
+          <a className="btn btn-red" href={`${REGISTER_URL}?plan=free`} target="_blank" rel="noopener noreferrer">
+            <IconBank /> {t("claim.cta")}
+          </a>
+          <p className="pp-small" style={{ marginTop: 12 }}>{t.rich("alreadyRegistered", { a: (c) => <a href={SIGN_IN_URL} target="_blank" rel="noopener noreferrer">{c}</a> })}</p>
+        </div>
+      </section>
+
       <section className="section">
         <div className="wrap">
           <h2 className="center">{t("decisionsTitle")}</h2>

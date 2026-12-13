@@ -203,6 +203,12 @@
     "small": "Listing is free. Monitor starts with a 14-day free trial when you verify your organisation. Enterprise adds <a>consent-based sharing with associations and regulators</a>.",
     "devicesAlt": "The GeoATM operator portal on a tablet, showing a bank's ATM network across London with other institutions, network gaps and coverage gaps, and on a phone, showing availability with exceptions, competitor locations and customer issues.",
     "devicesCaption": "The operator portal. Illustrative data.",
+    "claim": {
+      "title": "Claim your free listing",
+      "body": "Your ATMs may already be on GeoATM, from the public record. Claiming them is free: sign up, claim your ATMs in the operator portal, and keep their locations, hours and details correct.",
+      "reports": "Once your organisation is verified, Monitor is free for 14 days. It shows what customers report at each of your ATMs, such as an ATM with no cash, beside the status you publish.",
+      "cta": "Claim your free listing"
+    },
     "decisionsTitle": "Three decisions, one network",
     "decisions": {
       "coverage": {
