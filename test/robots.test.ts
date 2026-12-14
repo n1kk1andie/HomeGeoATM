@@ -1,13 +1,21 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { BULK_SCRAPERS, WELCOME, robotsRules } from "../lib/robots.ts";
+import { AI_TRAINING_CRAWLERS, WELCOME, robotsRules } from "../lib/robots.ts";
 
-test("search engines and AI assistants may read every page; only the API is kept out", () => {
-  const [scrapers, everyone] = robotsRules();
-  assert.deepEqual(scrapers, { userAgent: ["CCBot", "Bytespider"], disallow: "/" });
+test("AI training crawlers and bulk scrapers are refused everywhere", () => {
+  const [training] = robotsRules();
+  assert.deepEqual(training, { userAgent: AI_TRAINING_CRAWLERS, disallow: "/" });
+  for (const ua of ["GPTBot", "ClaudeBot", "anthropic-ai", "CCBot", "Google-Extended", "Applebot-Extended", "Bytespider", "meta-externalagent", "Amazonbot", "cohere-ai", "Diffbot", "omgili"]) {
+    assert.ok(AI_TRAINING_CRAWLERS.includes(ua), ua);
+    assert.ok(!WELCOME.includes(ua), ua);
+  }
+});
+
+test("search engines and AI search assistants may read every page; only the API is kept out", () => {
+  const [, everyone] = robotsRules();
   assert.deepEqual(everyone, { userAgent: WELCOME, allow: "/", disallow: "/api/" });
-  for (const ua of ["Googlebot", "Bingbot", "Google-Extended", "GPTBot", "OAI-SearchBot", "ChatGPT-User", "ClaudeBot", "Claude-SearchBot", "Claude-User", "anthropic-ai", "PerplexityBot", "Perplexity-User", "Applebot", "Applebot-Extended", "DuckAssistBot", "meta-externalagent", "*"]) {
+  for (const ua of ["Googlebot", "Bingbot", "OAI-SearchBot", "ChatGPT-User", "Claude-SearchBot", "Claude-User", "PerplexityBot", "Perplexity-User", "Applebot", "DuckAssistBot", "*"]) {
     assert.ok(WELCOME.includes(ua), ua);
-    assert.ok(!BULK_SCRAPERS.includes(ua), ua);
+    assert.ok(!AI_TRAINING_CRAWLERS.includes(ua), ua);
   }
 });
