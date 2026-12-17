@@ -78,6 +78,8 @@ export default async function SiteFooter() {
             {" · "}
             {t.rich("partOf", { a: link("https://www.tumblehillholdings.com/research/labs/geo") })}
             <br />
+            {t.rich("studio", { a: link("https://www.tumblehillholdings.com") })}
+            <br />
             <br />
             {t("rights")}
             <br />
